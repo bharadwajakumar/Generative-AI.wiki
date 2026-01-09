@@ -29,7 +29,6 @@ https://github.com/bharadwajakumar/Natural-Language-Processing/files/12545401/Ba
 
 https://github.com/bharadwajakumar/Natural-Language-Processing/files/12246221/HMM.Model.pdf
 
-
-
+https://www.mygreatlearning.com/blog/pos-tagging/
 
 
