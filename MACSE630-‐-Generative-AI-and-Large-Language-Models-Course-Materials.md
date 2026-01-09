@@ -18,5 +18,9 @@ https://github.com/bharadwajakumar/Natural-Language-Processing/files/12404446/wo
 
 https://github.com/bharadwajakumar/Natural-Language-Processing/files/12545401/Bayes_classifier.pdf
 
+https://github.com/bharadwajakumar/Natural-Language-Processing/files/12246221/HMM.Model.pdf
+
+
+
 
 
