@@ -10,6 +10,7 @@ https://github.com/bharadwajakumar/Natural-Language-Processing/files/11994896/Ju
 https://github.com/bharadwajakumar/Natural-Language-Processing/files/12170588/Handbook-of-nlp.pdf
 
  
+[Deep.Learning.for.NLP.and.Speech.Recognitio.pdf](https://github.com/user-attachments/files/24525143/Deep.Learning.for.NLP.and.Speech.Recognitio.pdf)
 
 
 # Syllabus
