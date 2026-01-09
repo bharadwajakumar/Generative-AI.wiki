@@ -10,3 +10,13 @@
 
 # Materials
 
+https://www.analyticsvidhya.com/blog/2021/06/part-5-step-by-step-guide-to-master-nlp-text-vectorization-approaches/
+
+https://github.com/bharadwajakumar/Natural-Language-Processing/files/12404445/wordembedding-2.pdf
+
+https://github.com/bharadwajakumar/Natural-Language-Processing/files/12404446/wordembedding-1.pdf
+
+https://github.com/bharadwajakumar/Natural-Language-Processing/files/12545401/Bayes_classifier.pdf
+
+
+
