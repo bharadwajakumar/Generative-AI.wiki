@@ -9,7 +9,7 @@ https://github.com/bharadwajakumar/Natural-Language-Processing/files/11994896/Ju
 
 https://github.com/bharadwajakumar/Natural-Language-Processing/files/12170588/Handbook-of-nlp.pdf
 
-https://github.com/bharadwajakumar/Natural-Language-Processing/files/11995692/Uday.Kamath.John.Liu.James.Whitaker.-.Deep.Learning.for.NLP.and.Speech.Recognition-Springer.International.Publishing.2019.pdf
+ 
 
 
 # Syllabus
