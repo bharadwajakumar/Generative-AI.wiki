@@ -12,6 +12,16 @@ https://github.com/bharadwajakumar/Natural-Language-Processing/files/12170588/Ha
  
 [Deep.Learning.for.NLP.and.Speech.Recognitio.pdf](https://github.com/user-attachments/files/24525143/Deep.Learning.for.NLP.and.Speech.Recognitio.pdf)
 
+# CAT -1 Question Paper
+
+[50319_MACSE630_CAT_1.pdf](https://github.com/user-attachments/files/25031495/50319_MACSE630_CAT_1.pdf)
+
+
+# CAT -1 ANswers
+
+
+[Answers.pdf](https://github.com/user-attachments/files/25031503/Answers.pdf)
+
 
 # Syllabus
 
