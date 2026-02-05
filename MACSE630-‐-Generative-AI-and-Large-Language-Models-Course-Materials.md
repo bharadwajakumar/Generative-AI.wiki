@@ -41,4 +41,4 @@ https://github.com/bharadwajakumar/Natural-Language-Processing/files/12246221/HM
 
 https://www.mygreatlearning.com/blog/pos-tagging/
 
-
+https://www.analyticsvidhya.com/blog/2023/08/adapting-bert-through-fine-tuning-for-downstream-tasks/
