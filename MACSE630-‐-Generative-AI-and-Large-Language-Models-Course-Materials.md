@@ -17,10 +17,16 @@ https://github.com/bharadwajakumar/Natural-Language-Processing/files/12170588/Ha
 [50319_MACSE630_CAT_1.pdf](https://github.com/user-attachments/files/25031495/50319_MACSE630_CAT_1.pdf)
 
 
-# CAT -1 ANswers
+# CAT -1 Answers
 
 
 [Answers.pdf](https://github.com/user-attachments/files/25031503/Answers.pdf)
+
+
+#CAT-2 Answers
+
+[Answers_CAT-2.pdf](https://github.com/user-attachments/files/26369511/Answers_CAT-2.pdf)
+
 
 
 # Syllabus
