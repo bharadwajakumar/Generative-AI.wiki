@@ -27,6 +27,12 @@ https://github.com/bharadwajakumar/Natural-Language-Processing/files/12170588/Ha
 
 [Answers_CAT-2.pdf](https://github.com/user-attachments/files/26369511/Answers_CAT-2.pdf)
 
+#FAT paper 2025-26
+
+[FAT_RR_APR26_CH2025260500410_Set[#41476].pdf](https://github.com/user-attachments/files/36425883/FAT_RR_APR26_CH2025260500410_Set.41476.pdf)
+
+
+
 
 
 # Syllabus
@@ -50,6 +56,8 @@ https://www.mygreatlearning.com/blog/pos-tagging/
 https://www.analyticsvidhya.com/blog/2023/08/adapting-bert-through-fine-tuning-for-downstream-tasks/
 
 [Bayes_classifier.pdf](https://github.com/user-attachments/files/36424606/Bayes_classifier.pdf)
+
+https://medium.com/nanonets/topic-modeling-with-lsa-psla-lda-and-lda2vec-555ff65b0b05
 
 
 
